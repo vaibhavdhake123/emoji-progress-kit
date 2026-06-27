@@ -114,7 +114,7 @@ MIT License
 
 ## Repository
 
-GitHub: https://github.com/vaibhavdhake/emoji-progress-kit
+GitHub: https://github.com/vaibhavdhake123/emoji-progress-kit
 
 ---
 
