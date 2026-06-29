@@ -2,6 +2,27 @@
   "name": "emoji-progress-kit",
   "version": "1.1.1",
   "license": "MIT",
+  "homepage": "https://github.com/vaibhavdhake123/emoji-progress-kit#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vaibhavdhake123/emoji-progress-kit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/vaibhavdhake123/emoji-progress-kit/issues"
+  },
+  "keywords": [
+    "emoji",
+    "progress",
+    "progress-bar",
+    "terminal",
+    "cli",
+    "typescript",
+    "node",
+    "loading",
+    "spinner",
+    "progress-indicator"
+  ],
+  "author": "Vaibhav Dhake",
   "scripts": {
     "dev": "tsx examples/demo.ts",
     "build": "tsup",
