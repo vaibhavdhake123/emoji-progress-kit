@@ -1,6 +1,6 @@
 {
   "name": "emoji-progress-kit",
-  "version": "1.1.2",
+  "version": "2.0.0",
   "license": "MIT",
   "homepage": "https://github.com/vaibhavdhake123/emoji-progress-kit#readme",
   "repository": {
@@ -13,14 +13,14 @@
   "keywords": [
     "emoji",
     "progress",
-    "progress-bar",
-    "terminal",
+    "bar",
     "cli",
-    "typescript",
-    "node",
+    "react",
+    "discord",
     "loading",
     "spinner",
-    "progress-indicator"
+    "animation",
+    "typescript"
   ],
   "author": "Vaibhav Dhake",
   "scripts": {
